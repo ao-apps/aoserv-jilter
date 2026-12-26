@@ -108,6 +108,7 @@ along with aoserv-jilter.  If not, see <https://www.gnu.org/licenses/>.
     <!-- Repository required here, too, so can find parent -->
     <repository>
       <id>aorepo-repository</id>
+      <name>AORepo Repository</name>
       <url>https://aorepo.org/maven2/</url>
       <releases>
         <updatePolicy>never</updatePolicy>
